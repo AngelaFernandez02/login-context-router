@@ -1,0 +1,37 @@
+/* Home.css */
+
+.home-container {
+  text-align: center;
+  margin-top: 80px;
+  font-family: Arial, sans-serif;
+  color: #2c3e50;
+}
+
+.home-container h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.home-container p {
+  font-size: 1.1rem;
+  color: #34495e;
+}
+
+.home-container a {
+  color: #1abc9c;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.home-container a:hover {
+  color: #16a085;
+}
+
+.auth-content {
+  background-color: #ecf0f1;
+  display: inline-block;
+  padding: 30px 50px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
